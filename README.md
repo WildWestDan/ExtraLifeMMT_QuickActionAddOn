@@ -10,4 +10,4 @@ WARNING: This is not a standalone datapack and will not work by itself!
 1. Download the latest `.zip` from the **Releases** tab.
 2. Drop the file into your world's `datapacks/` folder.
 3. Run `/reload` in-game.
-4. Check your Minecraft Keybinds to see what key Quick Action is assigned to (if any).
+4. Check your Minecraft Keybinds to see what key Quick Actions is assigned to (if any).
