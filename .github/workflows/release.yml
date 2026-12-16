@@ -23,7 +23,7 @@ jobs:
           mkdir -p dist
           zip -r "dist/ELMMT_QuickAddOn-${{ steps.version.outputs.ver }}.zip" \
             pack.mcmeta \
-            pack.png
+            pack.png \
             data/ \
             readme.md \
             -x "*.git*" "*.DS_Store"
